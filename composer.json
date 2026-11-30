@@ -1,0 +1,25 @@
+{
+  "name": "ubercool-tech/money",
+  "description": "General component of an abstracted monetary unit",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Money\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Sergei Rybakov",
+      "email": "ubercool.tech@gmail.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.4"
+  },
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  }
+}
